@@ -1,0 +1,85 @@
+
+1.A user is required to enter valid number in the form, but user sometimes input invalid data.
+
+Ask the user to enter a number.
+If the user enters something that is not a number, tell them it is wrong.
+Ask again until the user finally enters a correct number.
+When the user enters a valid number, accept it and continue.
+
+2.Write logic to find the most frequently occurring number in a given list.
+
+Read list of numbers.
+create dictionary to store counts.
+Traverse the list and update the count.
+Identify the highest frequency number.
+Display the frequently occurring number.
+
+3. Write logic to determine whether two given strings are anagrams.
+
+Take both strings.
+Remove spaces and convert all letters to the same case (like all lowercase).
+Check if both strings have the same number of characters.
+sort the letters of both strings.
+If both sorted strings look exactly the same, then they are anagrams.
+If they do not match, then they are not anagrams.
+
+4. Write logic to count the number of vowels in a given string.
+
+Take the string.
+Set the vowel count to zero.
+Go through each character in the string one by one.
+Check if the character is a vowel (a, e, i, o, u).
+If it is a vowel, increase the vowel count by 1.
+After checking all characters, the count you have is the total number of vowels.
+
+5. Write logic to reverse the order of words in a sentence while keeping the words themselves intact.
+
+Read the sentence.
+Split the sentence into individual words.
+Reverse the order of these words.
+Join the reversed words back into a sentence with spaces.
+Display the reversed word.
+
+6.  Write logic to find the missing number in a list containing n-1 numbers from 1 to n.
+
+Read the list of numbers.
+Calculate the expected sum of numbers from 1 to n using the formula n * (n + 1) / 2.
+Calculate the actual sum of numbers in the given list.
+Subtract the actual sum from the expected sum to find the missing number.
+Return or display the missing number.
+
+7.  Write logic to allow a withdrawal only if the balance is sufficient.
+
+Take the user’s current balance.
+Take the amount the user wants to withdraw.
+Compare the withdrawal amount with the balance.
+If the balance is greater than or equal to the withdrawal amount, allow the withdrawal.
+If the balance is less than the withdrawal amount, do not allow the withdrawal and show a message like “Insufficient balance.”
+
+8. Write logic to check whether a given list contains duplicate values.
+
+Take the list.
+Create an empty set to store seen values.
+Go through each item in the list one by one.
+For each item:
+If the item is already in the set, then the list has duplicate values.
+If not, add the item to the set.
+
+9. Write logic to calculate the sum of all digits in a given integer.
+
+Read the input number.
+Convert the number into individual digits.
+Initialize a sum variable to zero.
+Loop through each digit and add it to the sum variable.
+Return the sum of the digits.
+
+10. write logic to check if a given sentence is pangram.
+
+Take the sentence.
+Convert the whole sentence to lowercase.
+Create a set to store the letters you find.
+Go through each character in the sentence.
+If the character is a letter (a–z), add it to the set.
+After checking all characters, see how many unique letters are in the set.
+If the set contains all 26 letters, the sentence is a pangram.
+If it has fewer than 26 letters, it is not a pangram.
